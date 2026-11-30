@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Comfy | Wear Comfort; Live Style </title>
+    <nav>
+  <a href="index.html">Home</a> |
+  <a href="groupmembers.html">Group Members</a> |
+  <a href="aboutus.html">About Us</a> |
+</nav>
+</head>
+<body>
+<header>
+    <h1 align="center">Welcome to Comfy Wears</h1>
+    </header>
+     <header>
+        <h1 align="center"> Our Products </h1>
+    </header>
+
+    <br>
+    <br>
+<div class="product-box">
+<h3 id="productName"><u><b>Joggers</b></u></h3>
+<p><b>Image:</b></p>
+<img id="productImage" src="joggers.jpg" alt="Joggers" width="400" height="400">
+
+<p><b>Price: ₦30,000</b></p>
+<br>
+<br>
+
+<h2 align="center">place your order now!</h2>
+<form>
+Full name: <input type="text" placeholder="Enter your name" required><br><br>
+Email: <input type="email" placeholder="Enter your email" required><br><br>
+Phone: <input type="number" placeholder="Enter your number" required><br><br>
+Shipping Address: <input type="text" placeholder="House No.; Street; City" required><br><br>
+
+<label>Select Clothing Item:</label>
+<select id="item" onchange="showProduct()">
+<option value="joggers">Joggers-₦30,000</option>
+</select>
+
+<p>Gender:</p>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female<br><br>
+
+<label>Size:</label>
+<input type="number" value="1" min="1" max="10"><br><br>
+<input type="submit" value="Place Order">
+</form>
+
+
+
+</body>
+</html>
